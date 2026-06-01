@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.FilRouge" parent="Theme.AppCompat.Light.NoActionBar" />
+
+    <style name="Theme.FilRouge" parent="Base.Theme.FilRouge" />
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FilRouge</string>
+    <string name="picture_channel">picture_channel</string>
+    <string name="PICTURE_PRAM_NAME">PICTURE_PRAM_NAME</string>
+</resources>
